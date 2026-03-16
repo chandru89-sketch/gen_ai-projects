@@ -1,1 +1,1 @@
-# gen_ai-projects
+# smart-library
